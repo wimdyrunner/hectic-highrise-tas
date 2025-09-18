@@ -1,9 +1,8 @@
-RecordCount: 520
+RecordCount: 592
 
 #Start
 console load "RedYoshi29/Test Maps/1A-TestMapOne"
   62
-
   12,R,X
   13,R,J
   12,R,X
@@ -233,6 +232,7 @@ console load "RedYoshi29/Test Maps/1A-TestMapOne"
 #0:46.036(2708)
 #lvl_b-04
   40
+***S
    9,R
   13,R,J
   13,L,K
@@ -314,6 +314,46 @@ console load "RedYoshi29/Test Maps/1A-TestMapOne"
   10,L,Z
    5,L,J
 #1:02.373(3669)
+#lvl_c-00
   40
+  12,L,D,X
+   7,L,D
+  27,L,J
+  15,L,X
+  41,L,G
+  14,R,X
+  15,R,C
+  11,R,D,X
+  10,R,J
+***S
+  16,R,U,Z
+  15,L,U,X
+  11,L,D,C
+   4,R,J
+   6,L,D,X
+   1,L,J
+   9,L,D
+   1,L,K,G
+  10,L,J
+#1:06.368(3904)
+#lvl_c-01
+  40
+***S
+   8,L,J
+   4,G
+   2,R,J
+  17,R
+  15,L,Z
+  48
+  39,U,G
+   5,J
+  10,U,X
+  20
+***S
+  13,L,Z
+   2,R,J
+  10,R,D,X
+   1,L,J
+  12,L,D,X
 
  100
